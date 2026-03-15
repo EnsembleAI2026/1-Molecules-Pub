@@ -1,0 +1,18 @@
+[project]
+name = "1-molecules"
+version = "0.1.0"
+description = "Molecules"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "ipykernel>=7.2.0",
+    "lightgbm>=4.6.0",
+    "numpy>=2.0.0",
+    "pandas>=2.2.0,<3",
+    "pyarrow>=18.0.0",
+    "rdkit>=2024.9.1",
+    "scikit-fingerprints>=1.14.1",
+    "scikit-learn>=1.6.0",
+    "tqdm>=4.67.3",
+]
